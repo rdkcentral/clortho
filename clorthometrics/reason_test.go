@@ -20,9 +20,9 @@ import (
 
 	"github.com/lestrrat-go/jwx/v4/jwk"
 	"github.com/lestrrat-go/jwx/v4/jws"
+	"github.com/rdkcentral/clortho"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/clortho"
 )
 
 func TestReason(t *testing.T) {

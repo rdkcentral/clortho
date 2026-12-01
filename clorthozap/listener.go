@@ -6,7 +6,7 @@ package clorthozap
 import (
 	"errors"
 
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 )

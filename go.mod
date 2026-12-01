@@ -1,4 +1,4 @@
-module github.com/xmidt-org/clortho
+module github.com/rdkcentral/clortho
 
 go 1.27.1
 

@@ -10,9 +10,9 @@ import (
 	"testing"
 
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/clortho"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/clortho"
 	"github.com/xmidt-org/touchstone"
 	"github.com/xmidt-org/touchstone/touchtest"
 	"go.uber.org/zap"

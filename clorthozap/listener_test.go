@@ -7,9 +7,9 @@ import (
 	"errors"
 	"testing"
 
+	"github.com/rdkcentral/clortho"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/clortho"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"

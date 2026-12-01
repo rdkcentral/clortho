@@ -10,7 +10,7 @@ import (
 	"strconv"
 
 	"github.com/lestrrat-go/jwx/v4/jwk"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 )
 
 // The values of ReasonLabel.  The set is fixed so that the label cannot grow
