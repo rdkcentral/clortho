@@ -8,9 +8,9 @@ import (
 	"fmt"
 
 	"github.com/lestrrat-go/jwx/v4/jws"
-	"github.com/xmidt-org/clortho"
-	"github.com/xmidt-org/clortho/clorthometrics"
-	"github.com/xmidt-org/clortho/clorthozap"
+	"github.com/rdkcentral/clortho"
+	"github.com/rdkcentral/clortho/clorthometrics"
+	"github.com/rdkcentral/clortho/clorthozap"
 	"github.com/xmidt-org/touchstone"
 	"go.uber.org/fx"
 	"go.uber.org/zap"

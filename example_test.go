@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/lestrrat-go/jwx/v4/jws"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 )
 
 // A source reached over http or https must be given the client to reach it

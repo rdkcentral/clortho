@@ -7,7 +7,7 @@ import (
 	"errors"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 	"github.com/xmidt-org/touchstone"
 )
 

@@ -2,11 +2,15 @@
 
 clortho provides clientside management for cryptographic keys.
 
-[![Build Status](https://github.com/xmidt-org/clortho/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/clortho/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/clortho/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/clortho?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/clortho/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/clortho.svg)](https://github.com/xmidt-org/clortho/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/clortho)](https://pkg.go.dev/github.com/xmidt-org/clortho)
+[![Build Status](https://github.com/rdkcentral/clortho/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/clortho/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/clortho/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/clortho.svg)](https://github.com/rdkcentral/clortho/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/clortho)](https://pkg.go.dev/github.com/rdkcentral/clortho)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/clortho](https://github.com/xmidt-org/clortho).
+> The Go module path is now `github.com/rdkcentral/clortho`. To migrate, change
+> imports of `github.com/xmidt-org/clortho` to `github.com/rdkcentral/clortho`.
 
 ## Summary
 
@@ -53,12 +57,12 @@ number of providers of every kind for a
 them to it as one.
 
 The package documentation at
-[pkg.go.dev/github.com/xmidt-org/clortho](https://pkg.go.dev/github.com/xmidt-org/clortho)
+[pkg.go.dev/github.com/rdkcentral/clortho](https://pkg.go.dev/github.com/rdkcentral/clortho)
 has the full overview, including the readiness and rotation behavior.
 
 ## Install
 
-go get -u github.com/xmidt-org/clortho
+go get -u github.com/rdkcentral/clortho
 
 ## Contributing
 

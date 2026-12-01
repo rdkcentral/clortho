@@ -24,7 +24,7 @@ import (
 
 	"github.com/lestrrat-go/jwx/v4/jwa"
 	"github.com/lestrrat-go/jwx/v4/jws"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 )
 
 // newClient returns the HTTP client used to reach the server.
