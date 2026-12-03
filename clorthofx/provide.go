@@ -11,7 +11,7 @@ import (
 	"github.com/rdkcentral/clortho"
 	"github.com/rdkcentral/clortho/clorthometrics"
 	"github.com/rdkcentral/clortho/clorthozap"
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 )
