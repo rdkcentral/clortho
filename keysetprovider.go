@@ -11,8 +11,8 @@ import (
 
 	"github.com/lestrrat-go/jwx/v4/jwk"
 	"github.com/lestrrat-go/jwx/v4/jws"
-	"github.com/xmidt-org/chronon"
-	"github.com/xmidt-org/eventor"
+	"github.com/rdkcentral/chronon"
+	"github.com/rdkcentral/eventor"
 )
 
 // SourceStatus is the last outcome for one source, as reported by

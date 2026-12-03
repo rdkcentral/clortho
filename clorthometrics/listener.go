@@ -8,7 +8,7 @@ import (
 
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/rdkcentral/clortho"
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 )
 
 // ListenerOption is a configurable option passed to NewListener that
