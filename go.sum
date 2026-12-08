@@ -24,8 +24,8 @@ github.com/prometheus/common v0.74.0 h1:6iYW8MsYvmEnXFD9zLGgF0qmReaRhs3OMONu1c/n
 github.com/prometheus/common v0.74.0/go.mod h1:i/02C+FCst5B1etKgWesNrD49n+onplJCqUCtUKkOeA=
 github.com/prometheus/procfs v0.23.0 h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH/o4=
 github.com/prometheus/procfs v0.23.0/go.mod h1:3AVXO0FqLafyYFU/V/IQRZlC8Rgqz8Dm/x6pKLK+RIk=
-github.com/rdkcentral/chronon v0.1.17 h1:UvB1U7WMLYcY91H49hXRS5oNIhqUctwgFBmrEc0bz80=
-github.com/rdkcentral/chronon v0.1.17/go.mod h1:5YKbczXD23NG/cWo8pm4cd/zV95EGm0nHHjmIUxeIi8=
+github.com/rdkcentral/chronon v0.1.18 h1:nfbP5clSr1c2DQiJE2mPNocw4EaMppxDs0+5KTtNIec=
+github.com/rdkcentral/chronon v0.1.18/go.mod h1:5YKbczXD23NG/cWo8pm4cd/zV95EGm0nHHjmIUxeIi8=
 github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2NNZlQ=
 github.com/rdkcentral/eventor v1.0.55/go.mod h1:KhQoWpaYcjoDxtrcVPuM0o/XwCtSI0+HQ6PxOAYYCOY=
 github.com/rdkcentral/touchstone v0.1.11 h1:oyt6pDrBW5C+92JLWXWkoLYVy8Z1lY2w8BafG92EToY=
