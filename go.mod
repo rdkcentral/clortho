@@ -11,7 +11,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/chronon v0.1.17
 	github.com/rdkcentral/eventor v1.0.55
-	github.com/rdkcentral/touchstone v0.1.10
+	github.com/rdkcentral/touchstone v0.1.11
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
