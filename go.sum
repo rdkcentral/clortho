@@ -28,8 +28,8 @@ github.com/rdkcentral/chronon v0.1.17 h1:UvB1U7WMLYcY91H49hXRS5oNIhqUctwgFBmrEc0
 github.com/rdkcentral/chronon v0.1.17/go.mod h1:5YKbczXD23NG/cWo8pm4cd/zV95EGm0nHHjmIUxeIi8=
 github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2NNZlQ=
 github.com/rdkcentral/eventor v1.0.55/go.mod h1:KhQoWpaYcjoDxtrcVPuM0o/XwCtSI0+HQ6PxOAYYCOY=
-github.com/rdkcentral/touchstone v0.1.10 h1:3Yjl0FeboB6JrETVvOp1iF3QUU/PU9S5VOW0+PQZBdU=
-github.com/rdkcentral/touchstone v0.1.10/go.mod h1:GE2Xt36gzdcH1B0q+DvSkgLd5fCXRNgz2+vLwBTtNMc=
+github.com/rdkcentral/touchstone v0.1.11 h1:oyt6pDrBW5C+92JLWXWkoLYVy8Z1lY2w8BafG92EToY=
+github.com/rdkcentral/touchstone v0.1.11/go.mod h1:tKNAXOqGnu7IzfV9wgstgj2jpcBsScIyySzyfsJ9xw8=
 github.com/stretchr/objx v0.5.3 h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=
 github.com/stretchr/objx v0.5.3/go.mod h1:rDQraq+vQZU7Fde9LOZLr8Tax6zZvy4kuNKF+QYS+U0=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
