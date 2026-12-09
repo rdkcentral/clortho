@@ -290,6 +290,23 @@ func TestKeySetProviderStopThenStartAgain(t *testing.T) {
 	assert.Equal(t, int32(2), server.requests.Load())
 }
 
+// TestKeySetProviderStopRightAfterStart stops the provider before its refresh
+// goroutines have had a chance to run, many times over.  Under -race this
+// catches a refresh loop that reads the provider's run state after Start has
+// returned, since Stop clears that state.
+func TestKeySetProviderStopRightAfterStart(t *testing.T) {
+	rsaKey, _ := testPrivateKeys(t)
+	server := newKeyServer(t, publicJWK(t, rsaKey, "a", nil))
+
+	p, err := NewKeySetProvider(withTestClients(KeySetConfig{Sources: []RefreshSource{{URI: server.URL}, {URI: server.URL + "/b"}}}))
+	require.NoError(t, err)
+
+	for range 200 {
+		require.NoError(t, p.Start(context.Background()))
+		require.NoError(t, p.Stop(context.Background()))
+	}
+}
+
 func TestKeySetProviderStopHonorsTheContext(t *testing.T) {
 	rsaKey, _ := testPrivateKeys(t)
 	server := newKeyServer(t, publicJWK(t, rsaKey, "a", nil))
