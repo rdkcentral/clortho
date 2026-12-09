@@ -137,14 +137,16 @@ func (p *KeySetProvider) Start(context.Context) error {
 	p.done = make(chan struct{})
 	p.tasks = make([]*refreshTask, len(p.sources))
 
+	// The loops are handed the context rather than reading p.runCtx, which
+	// Stop clears under runLock while they may still be starting up.
 	var wg sync.WaitGroup
 	for i := range p.sources {
 		p.tasks[i] = newRefreshTask(p, i)
 		wg.Add(1)
-		go func(t *refreshTask) {
+		go func(t *refreshTask, ctx context.Context) {
 			defer wg.Done()
-			t.run(p.runCtx)
-		}(p.tasks[i])
+			t.run(ctx)
+		}(p.tasks[i], p.runCtx)
 	}
 
 	go func(done chan struct{}) {
